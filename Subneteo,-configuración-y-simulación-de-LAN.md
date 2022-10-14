@@ -18,12 +18,17 @@ Se realizó la configuración básica de los switches y router CISCo siguiendo l
 
 # Resultados
 
-Al realizar el montaje y configuración completa del sistema obtuvimos que:
-
 ## Verificación direcciones IP 
 
+**Comando IP CONFIG**
+
+![image](https://user-images.githubusercontent.com/78554835/195930158-62c0bbef-d430-455f-a7c3-7dbe076eaed9.png)
 
 ## Verificación de VLANS
+
+**Comando SHOW VLAN**
+
+![image](https://user-images.githubusercontent.com/78554835/195930883-6bf1150f-69ea-42a3-86e6-e3cbd4efa9b7.png)
 
 ## Configuración interVLANS
 
