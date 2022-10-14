@@ -1,7 +1,7 @@
 ### Juan Esteban Villalobos, Juan Sebastián Viracachá, Mariana Chacón
 
-aquí va el archivo PT
-aquí va el link del video
+[SOLUCIÓN PACKET TRACER](https://unisabanaedu-my.sharepoint.com/:u:/g/personal/marianachca_unisabana_edu_co/EZcsyzE6ZP9FrEIZkn6a8fEBDoDgRqC9ZJJc13DjO4wmlw?e=SXD2KM)
+
 
 
 # Procedimiento
