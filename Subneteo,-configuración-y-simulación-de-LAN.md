@@ -68,7 +68,7 @@ Se debe utilizar el protocolo de encapsulamiento IEEE 802.1Q o (dot1Q) utilizado
 ## Tráfico generado
 ![image](https://user-images.githubusercontent.com/94433515/195956785-5accbecf-723d-49a7-b3a1-686efea37a20.png)
 ![image](https://user-images.githubusercontent.com/94433515/195956795-e3664325-fc5a-43b3-bb7c-e16bbfd555df.png)
-
+En las imagenes anteriormente mostradas se demuestra que hay un tráfico de paquetes dentro de la red.
 
 # Conclusiones
 
