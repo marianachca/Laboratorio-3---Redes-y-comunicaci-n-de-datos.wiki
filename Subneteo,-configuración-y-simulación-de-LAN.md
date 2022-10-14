@@ -14,7 +14,26 @@ Seguido de esto se le asignó una IP a cada dispositivo correspondiente a su VLA
 
 ![image](https://user-images.githubusercontent.com/78554835/195761969-b15ac1a1-bc06-481b-b31e-be2c49161e95.png)
 
+Se realizó la configuración básica de los switches y router CISCo siguiendo la lista de comandos proporcionada en clase y se le asignaron las IP establecidas en la tabla anterior a cada interfaz de red. 
+
 # Resultados
+
+Al realizar el montaje y configuración completa del sistema obtuvimos que:
+
+## Verificación direcciones IP 
+
+
+## Verificación de VLANS
+
+## Configuración interVLANS
+
+## Conectividad entre PCs
+
+##  Verificación Telnet
+
+## Tráfico generado
+
+
 # Análisis
 # Conclusiones
 # Desafíos
