@@ -38,7 +38,7 @@ Se realizó la configuración básica de los switches y router CISCo siguiendo l
 Se debe configurar en la interface Fa 0/1
 
 2. ¿Cuántas subinterfaces se deben crear y configurar? 
-
+Se deben crear 4 subinterfaces.
 
 3. ¿Qué protocolo de encapsulamiento se debe configurar?
 
