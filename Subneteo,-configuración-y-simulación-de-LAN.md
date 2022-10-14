@@ -16,7 +16,7 @@ Seguido de esto se le asignó una IP a cada dispositivo correspondiente a su VLA
 
 Se realizó la configuración básica de los switches y router CISCo siguiendo la lista de comandos proporcionada en clase y se le asignaron las IP establecidas en la tabla anterior a cada interfaz de red. 
 
-# Resultados
+# Análisis y Resultados
 
 ## Verificación direcciones IP 
 
@@ -42,8 +42,6 @@ Se realizó la configuración básica de los switches y router CISCo siguiendo l
 
 ## Tráfico generado
 
-
-# Análisis
 # Conclusiones
 
 La practica de laboratorio nos permitió aplicar los conocimientos vistos en clase de subneteo y direccionamiento IPv4 en una red LAN, así mismo reforzar habilidades de cableado estructurado, configuración basica de dispositivos de red y uso de comandos de red.
