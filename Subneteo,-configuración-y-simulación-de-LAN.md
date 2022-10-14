@@ -42,6 +42,8 @@ Se realizó la configuración básica de los switches y router CISCo siguiendo l
 # Análisis
 # Conclusiones
 # Desafíos
+A la hora de realizar las pruebas observamos que había dificultades a la hora de realizar conexión entre computadores de la misma Vlan y diferente Vlan, por ende tampoco funcionaba el TELNET, para solucionarlo, miramos las conexiones y no encontrábamos ningún error, entonces decidimos realizar el cableado haciendo el seguimiento y verificando que los cables si estuvieran correctamente conectados por medio de la descripción que nos brinda Packet tracer.
+Por otro lado, tuvimos un problema con la conexión de entre los switches y computadores debido a que consideramos innecesario hacer uso de los "Copper wall mount" debido a que íbamos a hacer una conexión directa, sin embargo, al hacerlo de esta forma no funcionaba. Después de hacer la misma conexión pero esta vez sí haciendo uso de este, nos funcionó correctamente.
 # Referencias
 [1] Subnetting Examples There are three types of subnetting examples I will show in this document: 1) Subnetting when given a. (s. f.). Recuperado 13 de octubre de 2022, de https://docplayer.net/6714465-Subnetting-examples-there-are-three-types-of-subnetting-examples-i-will-show-in-this-document.html?classId=f93af03a-a8e8-434d-8f2f-44d977213e9b
 
