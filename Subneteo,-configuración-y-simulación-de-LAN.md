@@ -44,3 +44,4 @@ Se realizó la configuración básica de los switches y router CISCo siguiendo l
 # Desafíos
 # Referencias
 [1] Subnetting Examples There are three types of subnetting examples I will show in this document: 1) Subnetting when given a. (s. f.). Recuperado 13 de octubre de 2022, de https://docplayer.net/6714465-Subnetting-examples-there-are-three-types-of-subnetting-examples-i-will-show-in-this-document.html?classId=f93af03a-a8e8-434d-8f2f-44d977213e9b
+[2] Juan M. Aranda. Cisco Switch - Basic configuration. Slides
